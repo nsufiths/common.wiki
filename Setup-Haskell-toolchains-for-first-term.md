@@ -14,4 +14,18 @@ _Если вы линуксоид, то с большой вероятность
     3. Все остальные опции можно оставить по умолчанию
 2. Скачать и установать 7z [отсюда](https://www.7-zip.org/a/7z1900-x64.exe)
 3. Скачать последнюю версию GHC [отсюда](https://downloads.haskell.org/~ghc/9.0.1/ghc-9.0.1-x86_64-unknown-mingw32.tar.xz)
-4. Используя 7z, разархивируйте скачанную тарку 
+4. Используя 7z, разархивируйте скачанную тарку ![](https://sun9-88.userapi.com/impg/EQ3s0OphZ2yfZtz7SP_h5VJhPIjJY-zlpVloyw/iXL4b_GKDg0.jpg?size=915x579&quality=96&sign=831d05224da63092f48a605439fa1c61&type=album)
+5. Необходимо добавить папку **_префикс_инсталлляции_\ghc-9.0.1-x86_64-unknown-mingw32.tar\ghc-9.0.1-x86_64-unknown-mingw32\bin** в переменную окружения PATH. 
+<details> <summary>Ахтунг, большие картинки</summary>
+
+![](https://sun9-56.userapi.com/impg/yCFFKzIzjrRijEhyqkmBNdCAqAd-zBk51yfXvw/Hvr82g-Bceo.jpg?size=1280x1024&quality=96&sign=9db147370653ca4e93e7b58bb5c65fca&type=album)
+
+![](https://sun9-78.userapi.com/impg/UPsN4dM8Fdqu1sLp4pfY0ct9aTeQOfehfDoXOA/G4K_3oJmQEo.jpg?size=1280x1024&quality=96&sign=c9bcfb8aec66dee26de99e16f0161ecd&type=album)
+
+![](https://sun9-86.userapi.com/impg/Q-TbGcrIfIJ4WeYcSIYXX6nz4kmMng-K0HThrQ/I0MWoGJ0JuQ.jpg?size=1280x1024&quality=96&sign=0f4abfc6005e1bec4292a0881d30522d&type=album)
+
+![](https://sun9-12.userapi.com/impg/mKQ3wUflZDXSZ10sx6_yGtAqKHviCI2Iwucx8Q/wttezQsRr-M.jpg?size=1280x1024&quality=96&sign=20de1ddf8e59375d5f970a5ee79b58c3&type=album)
+
+![](https://sun9-87.userapi.com/impg/Qf2iVmWqD53BHeUUT70ywct9kMaYcaWF85YMhw/-Ex8q19quys.jpg?size=1280x1024&quality=96&sign=4a9225ac3161f6c489c3d1beeafca3c0&type=album)
+
+</details>

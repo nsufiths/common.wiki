@@ -1,1 +1,5 @@
 Добро пожаловать на эту wiki страничку!
+
+# Полезные страницы
+
+[Настройка окружения](https://github.com/nsufiths/common/wiki/Setup-Haskell-toolchains-for-first-term)

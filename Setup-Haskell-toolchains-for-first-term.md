@@ -10,8 +10,12 @@ _Если вы линуксоид, то с большой вероятность
 1. Скачать git [отсюда](https://git-scm.com/download/win)
     1. В процессе установки можно выбрать стандартный текстовый редактор для работы с гитом. Рекомендация выбирать тот редактор, который вы выбрали для написания кода. 
     2. Рекомендуется выбрать опцию с перезаписыванием PATH. Так можно будет использовать git не только из git bash, но и из стандартной консоли. 
-![](https://sun9-52.userapi.com/impg/gu-4uRMXxz4atgghHAihDhX60fi5r6rBFNRldg/v3BjmnVFQC0.jpg?size=495x390&quality=96&sign=017119b36b79fa665127e0866935eda2&type=album) 
+
+    ![](https://sun9-52.userapi.com/impg/gu-4uRMXxz4atgghHAihDhX60fi5r6rBFNRldg/v3BjmnVFQC0.jpg?size=495x390&quality=96&sign=017119b36b79fa665127e0866935eda2&type=album) 
+
+
     3. Все остальные опции можно оставить по умолчанию
+
 2. Скачать и установать 7z [отсюда](https://www.7-zip.org/a/7z1900-x64.exe)
 3. Скачать последнюю версию GHC [отсюда](https://downloads.haskell.org/~ghc/9.0.1/ghc-9.0.1-x86_64-unknown-mingw32.tar.xz)
 4. Используя 7z, разархивируйте скачанную тарку ![](https://sun9-88.userapi.com/impg/EQ3s0OphZ2yfZtz7SP_h5VJhPIjJY-zlpVloyw/iXL4b_GKDg0.jpg?size=915x579&quality=96&sign=831d05224da63092f48a605439fa1c61&type=album)

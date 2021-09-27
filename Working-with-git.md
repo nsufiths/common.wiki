@@ -1,1 +1,10 @@
-тык
+1. Сначала нужно зарегестрироваться на гитхабе и сообщить семинаристу свой никнейм
+2. Для каждого студента в [организации](https://github.com/nsufiths) создан приватный репозиторий формата `${GROUP_NUMBER}_${LASTNAME}`, где GROUP_NUMBER - номер группы студента, LASTNAME - фамилия студента. Репозиторий приватный доступ к этому репозиторию есть только у самого студента и семинариста.
+3. Дальнейшие действия показаны на примере общего репозитория. **НЕ НАДО ПОВТОРЯТЬ ПРОЦЕДУРУ С РЕПОЗИТОРИЕМ SHARED, ТОЛЬКО ДЛЯ СВОЕГО ПРИВАТНОГО РЕПОЗИТОРИЯ, К КОТОРОМУ ВАМ ДАЛИ ДОСТУП.**
+4. Форкните свой репозиторий. Репозиторий в организации будет содержать только полностью готовый код, прошедший все ревью семинариста. Вся активная разработка будет вестись вами в вашем форке. 
+![](https://sun9-21.userapi.com/impg/j4gbR-kcz5lWTcQRF2iYERyO7y_EahogXpVkwA/uAaX_KSU54k.jpg?size=1908x1012&quality=96&sign=6d059207c09df8ac4225fc7ed4b23741&type=album)
+5. После нажатия на кнопку начнется процесс форка и вас редиректнет на ваш новый рабочий репозиторий.![](https://sun9-7.userapi.com/impg/Yr934QJZQXF4ZSnvZJrTXTe3VkvEimZUy091bQ/c003RMfUnjc.jpg?size=1919x1009&quality=96&sign=61a2cf1641daf2d56410dbdc9911b6a3&type=album)
+6. Этот репозиторий находится в вашем профиле, а не в огранизации и виден только вам. ![](https://sun9-54.userapi.com/impg/PECwpPMGq4sCKRizm9vpuEy3Dp_DdN4K8ut7wQ/tq226SUpi7o.jpg?size=1940x1010&quality=96&sign=95ea0ae2fb06d4db5a615ae84c0329a9&type=album)
+7. Затем необходимо добавить себе в профиль SSH ключи. Сделать это можно в настройках своего профиля ![](https://sun9-2.userapi.com/impg/srkzL6_dNZbMym510C8GMq041_siQSDNC50uXw/tvQLXNqgHn0.jpg?size=1976x1008&quality=96&sign=6b691149821678aa73b2de71be875f16&type=album)
+8. Если у вас уже есть какой-то ssh ключ - можете переиспользовать его. Если нет, [воспользуйтесь следующей инструкцией](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+9. Далее репозиторий нужно склонировать. Для этого перейдите в удобную для вас папку, из удобной консоли запустите `git clone mycmd`, где mycmd нужно взять прокликав в **своем форке** по следующим местам: ![](https://sun9-21.userapi.com/impg/Hf2hHxJN2lBz37TnI2ALhIspu17oi6S1ZkBlMw/6dEgDiMrEx8.jpg?size=1908x1020&quality=96&sign=d70a72b19d1c90ef9f32722352208788&type=album)

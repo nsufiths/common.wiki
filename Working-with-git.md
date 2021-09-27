@@ -8,3 +8,7 @@
 7. Затем необходимо добавить себе в профиль SSH ключи. Сделать это можно в настройках своего профиля ![](https://sun9-2.userapi.com/impg/srkzL6_dNZbMym510C8GMq041_siQSDNC50uXw/tvQLXNqgHn0.jpg?size=1976x1008&quality=96&sign=6b691149821678aa73b2de71be875f16&type=album)
 8. Если у вас уже есть какой-то ssh ключ - можете переиспользовать его. Если нет, [воспользуйтесь следующей инструкцией](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 9. Далее репозиторий нужно склонировать. Для этого перейдите в удобную для вас папку, из удобной консоли запустите `git clone mycmd`, где mycmd нужно взять прокликав в **своем форке** по следующим местам: ![](https://sun9-21.userapi.com/impg/Hf2hHxJN2lBz37TnI2ALhIspu17oi6S1ZkBlMw/6dEgDiMrEx8.jpg?size=1908x1020&quality=96&sign=d70a72b19d1c90ef9f32722352208788&type=album)
+10. Создайте файл с вашим заданием, закомитьте и запушьте ![](https://sun9-76.userapi.com/impg/aIEFTZTvffLNTWKfvc383TXe7CHumiABTOeWww/F-5vR5On65Y.jpg?size=1914x980&quality=96&sign=a2b133f9de2ac40ca3ce742cf74b4ef7&type=album)
+11. После того, как работа над заданием закончена, создайте пулл реквест в основной репозиторий. ![](https://sun9-37.userapi.com/impg/dOBC8wAyHhVBgol3HpWJOJ6VhHYBt_kNyI8T2w/xoR039pgt-E.jpg?size=1920x1080&quality=96&sign=4787b561f6a2dfc307650960cfcc4e45&type=album)
+
+![](https://sun9-83.userapi.com/impg/PAZXPjb6NzIn27B3AgZjlDnVTDA-SwtntsR5vA/yGmQYlNfz8A.jpg?size=1920x1002&quality=96&sign=4ebef56f1554baa1bf61a075173e855a&type=album)

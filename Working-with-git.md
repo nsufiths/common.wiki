@@ -12,3 +12,4 @@
 11. После того, как работа над заданием закончена, создайте пулл реквест в основной репозиторий. ![](https://sun9-37.userapi.com/impg/dOBC8wAyHhVBgol3HpWJOJ6VhHYBt_kNyI8T2w/xoR039pgt-E.jpg?size=1920x1080&quality=96&sign=4787b561f6a2dfc307650960cfcc4e45&type=album)
 
 ![](https://sun9-83.userapi.com/impg/PAZXPjb6NzIn27B3AgZjlDnVTDA-SwtntsR5vA/yGmQYlNfz8A.jpg?size=1920x1002&quality=96&sign=4ebef56f1554baa1bf61a075173e855a&type=album)
+12. Добавьте себя в **assignee**, а своего семинариста - в **reviewers**. Должно выглядеть как-то так: (на примере студента jayhrat) ![](https://sun9-26.userapi.com/impg/S-hJMjy-6QI0wrkScDjeXsXOE0Y7AyGPZVj8lA/EGDx0kQxM60.jpg?size=1871x683&quality=96&sign=dbf9343e63ea83fa748d83cf0011053e&type=album)
